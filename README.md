@@ -64,7 +64,7 @@ A decentralized crowdfunding application built with Solidity, Hardhat, Next.js, 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/AlexKalll/crowd-funding-DApp.git
+git clone https://github.com/AryanS1239/CrowdFunding.git
 cd crowd-funding-DApp
 ```
 
@@ -530,4 +530,4 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 ## Support
 
-For questions, issues, or feature requests, please open an issue on [GitHub](https://github.com/AlexKalll/crowd-funding-DApp/issues).
+For questions, issues, or feature requests, please open an issue on [GitHub](https://github.com/AryanS1239/CrowdFunding/issues).
